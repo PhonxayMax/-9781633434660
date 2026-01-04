@@ -2,14 +2,13 @@
 
 Minimal LangChain demonstration with OpenRouter API integration.
 
-**Repository**: https://github.com/PhonxayMax/runtime-2026-01-04-a.git
-
+**Repository**: https://github.com/PhonxayMax/9781633434660.git
 ## Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/PhonxayMax/runtime-2026-01-04-a.git
-cd runtime-2026-01-04-a
+git clone https://github.com/PhonxayMax/9781633434660.git
+cd 9781633434660
 ```
 
 ## Setup
