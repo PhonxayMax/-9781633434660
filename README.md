@@ -38,7 +38,7 @@ OPENROUTER_BASE_URL=https://openrouter.ai/api/v1/
 
 ```bash
 # Windows (with UTF-8 encoding)
-PYTHONIOENCODING=utf-8 python demo/demo-01.py
+python demo/demo-01.py
 ```
 
 ## What It Does
