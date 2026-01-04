@@ -9,7 +9,7 @@ Minimal LangChain demonstration with OpenRouter API integration.
 ```bash
 # Clone the repository
 git clone https://github.com/PhonxayMax/runtime-2026-01-04-a.git
-cd runtime-2026-01-04-a/demo-langchain-01
+cd runtime-2026-01-04-a
 ```
 
 ## Setup
