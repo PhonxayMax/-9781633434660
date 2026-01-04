@@ -28,7 +28,7 @@ if not OPENROUTER_BASE_URL:
 llm = ChatOpenAI(
     api_key=SecretStr(OPENROUTER_API_KEY),
     base_url=OPENROUTER_BASE_URL,
-    model="openai/gpt-5.2",
+    model="google/gemini-3-flash-preview",
     temperature=0.7,
 )
 
